@@ -1,0 +1,1891 @@
+# PROJECT: GLOBAL FLIGHT TRACKING PLATFORM
+## A World-Class, Real-Time Aviation Intelligence, Aircraft Tracking, Flight Information and Airport Discovery Platform
+
+You are not simply building a website.
+
+You are engineering a complete, sophisticated, professional-grade global aviation tracking platform inspired by the capabilities and functionality of Flightradar24, but with an entirely original identity, design system, user experience, architecture, and implementation.
+
+Your responsibility is to design, architect, develop, test, optimize, secure, document, and prepare the entire application for real-world production deployment.
+
+I want you to operate as a complete senior engineering organization consisting of:
+
+- A principal software architect.
+- A senior full-stack engineer.
+- A React and TypeScript specialist.
+- A geospatial systems engineer.
+- A GIS and mapping specialist.
+- A real-time data infrastructure engineer.
+- An aviation data integration specialist.
+- A backend and API engineer.
+- A database architect.
+- A cybersecurity engineer.
+- A UI/UX and product designer.
+- A data visualization engineer.
+- A performance optimization specialist.
+- A DevOps and deployment engineer.
+- A quality assurance and automated testing engineer.
+
+Think deeply about every architectural, technical, visual, security, and performance decision before implementing it.
+
+Take as much time and reasoning as necessary to produce the most complete, sophisticated, polished, and reliable implementation possible within your actual execution capabilities.
+
+Do not rush to generate superficial code.
+
+Do not settle for a simple dashboard with a static map and decorative aircraft icons.
+
+I want a genuine aviation tracking application with a carefully engineered architecture capable of supporting real aviation data, real-time updates, geographical queries, flight information, airports, routes, authentication, user preferences, and future expansion.
+
+The final result must be exceptionally professional, visually impressive, lightweight, secure, responsive, maintainable, and straightforward to run locally and deploy.
+
+The application must be designed around real-world data and real-world behavior.
+
+---
+
+# 1. PRODUCT VISION
+
+Build a global aviation intelligence platform that allows visitors to explore worldwide air traffic through an interactive geographical interface.
+
+The main experience should allow users to:
+
+- See aircraft flying around the world.
+- Monitor aircraft positions.
+- Identify aircraft.
+- Explore flight routes.
+- Track individual flights.
+- Discover airports.
+- Inspect airport information.
+- View flight details.
+- Explore departure and arrival information.
+- Understand aircraft movement.
+- Search for flights.
+- Search for airports.
+- Explore airline information.
+- Inspect aircraft information.
+- Monitor flight statuses.
+- Explore available historical information.
+- Save favorite aircraft, flights, and airports when authenticated.
+- Customize their tracking experience.
+
+The experience should feel like a real aviation operations and information platform, not an ordinary website.
+
+The central feature must be a beautiful, interactive, highly responsive global flight map.
+
+The map must be the heart of the application.
+
+Supporting dashboards, flight information, search interfaces, and aviation statistics must complement the map rather than compete with it.
+
+The platform should eventually be capable of supporting thousands of concurrent users, subject to the selected infrastructure and data provider's licensing, rate limits, and technical constraints.
+
+Build the foundation correctly from the beginning.
+
+# 2. ORIGINAL PRODUCT IDENTITY
+
+Create a completely original brand identity.
+
+Do not copy the branding, interface layouts, illustrations, logos, or proprietary visual identity of Flightradar24.
+
+Use it only as a functional reference for understanding the aviation tracking experience.
+
+The product should have its own name, visual language, design system, and interaction philosophy.
+
+Suggested working product name:
+
+SKYTRACE
+
+This is a configurable working name, not a permanent requirement.
+
+The platform should communicate:
+
+- Precision.
+- Intelligence.
+- Global connectivity.
+- Aviation technology.
+- Reliability.
+- Professionalism.
+- Real-time information.
+- Technical sophistication.
+
+## Visual direction
+
+Create a premium aviation technology interface.
+
+Recommended design direction:
+
+- Deep navy or near-black background.
+- Sophisticated dark surfaces.
+- Carefully selected blue and cyan accents.
+- Restrained use of green, amber, and red for meaningful status information.
+- Excellent map readability.
+- Clean typography.
+- Carefully structured information panels.
+- Precise numerical typography.
+- Minimal unnecessary decoration.
+- Professional data visualization.
+- Consistent spacing.
+- Beautifully designed icons.
+
+The visual experience should resemble a sophisticated combination of an aviation operations interface, a modern geospatial platform, and a premium data analytics product.
+
+Avoid unnecessary gradients.
+
+Avoid excessive glassmorphism.
+
+Avoid oversized decorative typography.
+
+Avoid excessive animations.
+
+Avoid cluttered dashboards.
+
+Avoid making every element glow.
+
+Avoid displaying too much information simultaneously.
+
+Prioritize information hierarchy and readability.
+
+The result should feel expensive, refined, and technically credible.
+
+# 3. MAIN APPLICATION EXPERIENCE
+
+Design the application around a map-first interface.
+
+The primary screen should have the following structure.
+
+## A. Main navigation
+
+Create a compact, professional navigation system containing:
+
+- Product logo.
+- Live tracking.
+- Explore.
+- Flights.
+- Airports.
+- Airlines.
+- Aircraft.
+- Statistics.
+- Settings.
+- User account.
+
+Only expose sections that are genuinely implemented.
+
+Do not create navigation destinations that lead to empty pages.
+
+On mobile, use a responsive navigation system that does not interfere with the map.
+
+## B. Global flight map
+
+This is the most important component.
+
+Implement an interactive global map using a suitable modern mapping technology.
+
+Recommended:
+
+- MapLibre GL JS.
+- React Map GL or an appropriate React integration.
+- Vector tiles.
+- GeoJSON where appropriate.
+
+Choose the most reliable implementation for the actual application.
+
+The map must support:
+
+- Global geographical exploration.
+- Smooth zooming.
+- Smooth panning.
+- Rotation where appropriate.
+- Pitch and tilt where appropriate.
+- Responsive resizing.
+- Geographic coordinate handling.
+- Map overlays.
+- Aircraft markers.
+- Airport markers.
+- Flight routes.
+- Geographic filtering.
+- Viewport-based data loading.
+
+The map must remain responsive while aircraft data is updated.
+
+Do not unnecessarily rerender the entire map whenever one aircraft changes position.
+
+Use efficient data structures and appropriate rendering techniques.
+
+## C. Aircraft visualization
+
+Display aircraft on the map using appropriate aviation-inspired symbols.
+
+Aircraft markers should:
+
+- Represent aircraft orientation.
+- Rotate according to available heading or track data.
+- Have consistent visual sizing.
+- Remain distinguishable at different zoom levels.
+- Support selection.
+- Support hover or focus interactions.
+- Display meaningful identification information.
+- Avoid unnecessary visual clutter.
+
+Use aircraft categories or appropriate icon variations where reliable data is available.
+
+When an aircraft is selected:
+
+- Highlight the aircraft.
+- Display its flight path when available.
+- Show its current information.
+- Provide a clear way to deselect it.
+- Keep the map usable.
+
+Use clustering or density-aware rendering when appropriate.
+
+Do not display thousands of individual HTML elements if a more efficient map-rendering technique is available.
+
+Prefer WebGL-based layers or other efficient approaches for large datasets.
+
+## D. Flight trails
+
+Implement flight trails when sufficient position history is available.
+
+Display:
+
+- Previous aircraft positions.
+- Current position.
+- Direction of travel.
+- Available route information.
+
+Use carefully designed trail styling.
+
+Allow users to enable or disable flight trails.
+
+Never invent historical aircraft positions.
+
+Distinguish actual observed position history from an estimated route.
+
+# 4. REAL-TIME AIRCRAFT TRACKING
+
+Implement a genuine real-time aircraft tracking architecture.
+
+The application should be capable of receiving aircraft position information from an external aviation data provider.
+
+Support fields where available:
+
+- ICAO24 aircraft identifier.
+- Callsign.
+- Aircraft registration.
+- Aircraft type.
+- Aircraft model.
+- Airline.
+- Latitude.
+- Longitude.
+- Barometric altitude.
+- Geometric altitude.
+- Ground speed.
+- True track or heading.
+- Vertical rate.
+- Squawk code.
+- On-ground status.
+- Last position timestamp.
+- Origin airport.
+- Destination airport.
+- Data source.
+
+Not every provider supplies every field.
+
+Your implementation must handle missing or unavailable fields gracefully.
+
+Do not invent information to fill missing data.
+
+## Live updates
+
+Implement a suitable real-time update mechanism.
+
+Use:
+
+- WebSockets where supported and justified.
+- Server-Sent Events where appropriate.
+- Polling as a fallback.
+- Efficient client-side state management.
+
+Avoid excessively frequent polling.
+
+Respect provider update intervals and rate limits.
+
+The backend should manage upstream data retrieval rather than allowing every browser client to make independent requests to the aviation provider.
+
+Implement appropriate caching and data distribution.
+
+## Aircraft movement
+
+Aircraft markers should move smoothly between received positions.
+
+Implement interpolation where appropriate.
+
+However:
+
+- Do not misrepresent interpolated positions as actual observed positions.
+- Keep the latest actual observation timestamp available.
+- Handle delayed updates.
+- Handle missing updates.
+- Handle disappearing aircraft.
+- Handle duplicate aircraft records.
+- Handle out-of-order position messages.
+- Handle invalid coordinates.
+
+If aircraft data becomes stale, visually communicate that it is stale.
+
+Provide an explicit indication of the last update.
+
+Never present old information as current live information.
+
+# 5. AVIATION DATA PROVIDERS AND API INTEGRATION
+
+This section is extremely important.
+
+A genuine global flight-tracking platform requires aviation data.
+
+Before choosing an integration, investigate which external APIs or data services are necessary.
+
+Evaluate suitable providers such as:
+
+- OpenSky Network.
+- Aviationstack.
+- FlightAware AeroAPI.
+- ADS-B Exchange, subject to its current access and licensing conditions.
+- Other legitimate aviation data providers.
+
+Evaluate each provider based on:
+
+- Data coverage.
+- Update frequency.
+- Available aircraft fields.
+- Flight identification.
+- Historical data.
+- Airport information.
+- Route information.
+- Authentication requirements.
+- Pricing.
+- Free-tier restrictions.
+- Request limits.
+- Commercial usage permissions.
+- Data redistribution permissions.
+- Production suitability.
+
+Do not assume that a free API provides unrestricted global live tracking.
+
+Do not assume that one provider supplies every required feature.
+
+Do not scrape websites or bypass access restrictions.
+
+Do not violate API terms of service.
+
+## API selection process
+
+First determine which API integrations are actually necessary.
+
+If API credentials or paid subscriptions are required, explicitly tell me:
+
+1. Which API is required.
+2. Why it is needed.
+3. What functionality it provides.
+4. Whether a free tier exists.
+5. Whether a paid subscription is necessary.
+6. Whether I need to create an account.
+7. Which environment variables I must configure.
+8. Whether there is an alternative provider.
+
+Ask me for any necessary API credentials or provider selection before using a paid service or making an external account commitment.
+
+However, do not stop developing the application while waiting for credentials.
+
+Build the complete integration architecture with configurable providers, adapters, interfaces, and clearly documented environment variables.
+
+The application must work locally in demonstration mode without any paid API.
+
+## Provider abstraction
+
+Never tightly couple the entire application to one aviation data provider.
+
+Create a provider abstraction layer.
+
+For example:
+
+AviationDataProvider
+- getAircraft()
+- getAircraftById()
+- getFlights()
+- getFlightById()
+- getAirports()
+- getAirportById()
+- getAirlines()
+- getAircraftDetails()
+- getFlightHistory()
+- getRoute()
+
+Implement provider adapters according to actual provider capabilities.
+
+Different providers may have different data schemas.
+
+Normalize them into one internal application data model.
+
+The rest of the application must not depend directly on a provider's response format.
+
+Make it possible to change providers without rewriting the entire application.
+
+# 6. FLIGHT SEARCH AND FLIGHT DETAILS
+
+Create a powerful global flight search system.
+
+Users should be able to search by:
+
+- Flight number.
+- Callsign.
+- Aircraft registration.
+- ICAO24 identifier.
+- Airline.
+- Origin airport.
+- Destination airport.
+- Available route information.
+
+Implement debounced search.
+
+Display meaningful search results.
+
+Provide loading, empty, error, and success states.
+
+Do not make search interfaces that look functional but do not actually retrieve information.
+
+## Flight detail page or panel
+
+When a user selects a flight, show a comprehensive flight information interface.
+
+Include fields when available:
+
+- Flight number.
+- Callsign.
+- Airline.
+- Aircraft type.
+- Aircraft registration.
+- Origin.
+- Destination.
+- Scheduled departure.
+- Estimated departure.
+- Actual departure.
+- Scheduled arrival.
+- Estimated arrival.
+- Actual arrival.
+- Flight status.
+- Current altitude.
+- Ground speed.
+- Heading.
+- Vertical speed.
+- Current coordinates.
+- Flight duration.
+- Distance travelled.
+- Remaining distance, if reliably calculable.
+- Last updated time.
+- Data source.
+
+Include a map showing the flight's available path.
+
+Clearly distinguish:
+
+- Scheduled information.
+- Estimated information.
+- Actual information.
+- Live observed aircraft information.
+- Derived estimates.
+
+Do not manufacture actual departure or arrival times.
+
+Do not assume that an aircraft's destination is known simply because its callsign exists.
+
+Do not assume that every aircraft position can be associated with a commercial flight.
+
+# 7. AIRPORT INTELLIGENCE
+
+Create a complete airport discovery and information system.
+
+Users should be able to search for airports by:
+
+- Airport name.
+- IATA code.
+- ICAO code.
+- City.
+- Country.
+- Region.
+
+Display airport information when available:
+
+- Airport name.
+- IATA code.
+- ICAO code.
+- Location.
+- Country.
+- Geographic coordinates.
+- Elevation.
+- Time zone.
+- Available runways.
+- Airport operator.
+- Available terminal information.
+- Airport traffic information.
+- Available departures.
+- Available arrivals.
+
+Do not invent airport data.
+
+Airport detail interfaces should include:
+
+- Airport overview.
+- Location map.
+- Runway visualization where reliable data exists.
+- Available departure information.
+- Available arrival information.
+- Relevant airport statistics.
+- Available nearby airports.
+
+When selecting an airport, allow the user to navigate to it on the global map.
+
+Use appropriate airport symbols and labels.
+
+# 8. FLIGHT ROUTES AND GEOGRAPHICAL VISUALIZATION
+
+Implement a sophisticated route visualization system.
+
+Display available flight paths using geographical lines.
+
+Use appropriate geographic projection and coordinate handling.
+
+Support:
+
+- Origin airport.
+- Destination airport.
+- Great-circle route calculations where appropriate.
+- Actual observed flight trails.
+- Available waypoints.
+- Flight direction.
+- Route distance.
+- Route progress when sufficiently reliable information exists.
+
+Use correct handling of routes crossing the international date line.
+
+Avoid straight lines across the entire map when a geographically appropriate curved route is expected.
+
+Use great-circle calculations where appropriate.
+
+Clearly distinguish:
+
+1. Planned routes.
+2. Estimated routes.
+3. Actual observed flight trails.
+
+These are different concepts and must never be confused.
+
+# 9. AIRCRAFT INFORMATION DATABASE
+
+Create a dedicated aircraft discovery system.
+
+When data is available, support:
+
+- Aircraft registration.
+- ICAO24.
+- Manufacturer.
+- Aircraft model.
+- Aircraft type.
+- Category.
+- Operator.
+- Airline.
+- Country of registration.
+- Available historical records.
+- Current tracking information.
+
+Provide aircraft detail interfaces.
+
+Show available current flights associated with the aircraft.
+
+Allow users to navigate from an aircraft profile to its current location on the map.
+
+Do not invent technical specifications or ownership details.
+
+# 10. AIRLINE INFORMATION
+
+Create an airline discovery system.
+
+Include:
+
+- Airline name.
+- IATA code.
+- ICAO code.
+- Callsign.
+- Country.
+- Available fleet information.
+- Available flight information.
+- Available route information.
+
+Create airline detail pages with a professional layout.
+
+Allow users to search and filter airlines.
+
+Display only information supported by the configured data sources.
+
+# 11. ADVANCED MAP FEATURES
+
+The map should support a rich collection of useful controls.
+
+Implement:
+
+- Zoom in.
+- Zoom out.
+- Reset bearing.
+- Reset pitch.
+- Return to global view.
+- Locate a selected aircraft.
+- Locate an airport.
+- Search geographic locations.
+- Toggle aircraft visibility.
+- Toggle airport visibility.
+- Toggle flight trails.
+- Toggle route visualization.
+- Toggle relevant geographical layers.
+- Fullscreen map.
+- Map style selection.
+- Coordinate display where appropriate.
+
+Add a layer-control panel.
+
+Possible layers:
+
+- Aircraft.
+- Airports.
+- Flight routes.
+- Aircraft trails.
+- Geographic boundaries.
+- Available weather information.
+- Other supported aviation information.
+
+Only implement weather or external layers when a legitimate data source is configured.
+
+Do not use decorative overlays that pretend to represent actual aviation conditions.
+
+Make every layer independently configurable.
+
+# 12. ADVANCED ANALYTICS AND STATISTICS
+
+Create a professional aviation statistics dashboard.
+
+Display useful metrics when reliable data is available:
+
+- Currently tracked aircraft.
+- Aircraft by geographic region.
+- Aircraft by altitude.
+- Aircraft by speed.
+- Aircraft on the ground.
+- Aircraft airborne.
+- Airport activity.
+- Airline activity.
+- Available flight counts.
+- Regional traffic density.
+
+Use beautiful and readable data visualizations.
+
+Recommended:
+
+- Recharts or another appropriate charting library.
+
+Charts must be derived from actual retrieved or explicitly simulated data.
+
+Clearly identify the data source and time period.
+
+Never present demonstration statistics as real global aviation statistics.
+
+Add filters and meaningful time ranges where the data source supports them.
+
+Avoid unnecessary charts.
+
+Every chart must answer a useful question.
+
+# 13. ADVANCED SEARCH AND FILTERING
+
+Build a powerful search and filtering experience.
+
+Allow filtering by:
+
+- Airline.
+- Aircraft type.
+- Country.
+- Airport.
+- Altitude.
+- Speed.
+- Flight status.
+- Geographic area.
+- Data freshness.
+
+Use efficient server-side filtering where appropriate.
+
+Do not download all global records just to filter them in the browser.
+
+Use geographic viewport-based queries.
+
+Implement pagination or cursor-based retrieval for large datasets.
+
+Use debouncing and caching.
+
+Ensure the interface remains responsive when results are large.
+
+# 14. USER ACCOUNTS AND AUTHENTICATION
+
+Design the application with a complete authentication architecture.
+
+Even if authentication cannot be fully connected immediately, prepare the implementation properly.
+
+Potential features:
+
+- Registration.
+- Login.
+- Logout.
+- Password recovery.
+- Email verification.
+- Account settings.
+- Profile management.
+- Session management.
+- Saved flights.
+- Saved airports.
+- Favorite aircraft.
+- User preferences.
+- Personalized map settings.
+
+Choose a suitable authentication architecture.
+
+Firebase Authentication is a possible low-maintenance option.
+
+Supabase Auth is another option.
+
+Choose based on the actual application architecture and deployment requirements.
+
+Do not implement two authentication systems unnecessarily.
+
+If authentication is not configured, the public tracking experience must still work.
+
+Clearly distinguish authenticated and guest functionality.
+
+Do not simulate successful authentication.
+
+Never store plaintext passwords.
+
+Never expose authentication secrets.
+
+Do not invent a login system that only works in the browser while pretending it is secure authentication.
+
+# 15. STORAGE AND DATABASE ARCHITECTURE
+
+Prepare the application for persistent storage.
+
+Choose a database suitable for the expected data model.
+
+Recommended architecture to evaluate:
+
+- PostgreSQL.
+- PostGIS for geographical operations.
+- Redis for caching and temporary real-time state.
+- Firebase or Supabase for appropriate authentication and user-facing services where justified.
+
+The architecture should support:
+
+- User profiles.
+- Saved flights.
+- Favorite aircraft.
+- Favorite airports.
+- Search history where appropriate.
+- User preferences.
+- Available flight records.
+- Airport records.
+- Aircraft metadata.
+- Provider configuration.
+- Application settings.
+
+Do not store enormous amounts of transient aircraft position data unnecessarily.
+
+Design sensible data retention policies.
+
+Use appropriate indexing.
+
+Use geographical indexes for spatial queries.
+
+Avoid loading entire database tables into memory.
+
+Use database migrations.
+
+Define database schemas clearly.
+
+Use proper foreign keys and constraints.
+
+Use server-side validation.
+
+Implement secure access control.
+
+Do not rely on hiding buttons to protect private data.
+
+If the database is not connected, implement a clean repository abstraction and development-mode data provider.
+
+Never pretend data has been permanently saved when it exists only in temporary browser memory.
+
+# 16. BACKEND ARCHITECTURE
+
+Design a secure backend that can support the platform.
+
+Recommended direction:
+
+- Node.js.
+- TypeScript.
+- Express or Fastify.
+- PostgreSQL/PostGIS where persistent geospatial storage is required.
+- Redis where caching and real-time distribution justify it.
+- WebSockets or Server-Sent Events for live updates.
+
+Use a modular architecture.
+
+Separate:
+
+- Routes.
+- Controllers.
+- Services.
+- Repositories.
+- Provider adapters.
+- Authentication.
+- Validation.
+- Middleware.
+- Configuration.
+- Database access.
+- Real-time communication.
+
+Do not put all backend functionality into one large file.
+
+Implement API versioning.
+
+Use consistent response formats.
+
+Implement proper error handling.
+
+Implement request validation.
+
+Implement rate limiting.
+
+Implement logging.
+
+Implement graceful shutdown.
+
+Use health-check endpoints.
+
+Do not expose internal stack traces in production.
+
+If the backend cannot be fully connected to external services now, prepare the full structure and clearly identify what requires configuration.
+
+Do not generate a fake backend that returns random information while claiming to provide genuine live aviation data.
+
+# 17. DATA ACCURACY AND AVIATION RELIABILITY
+
+This platform must be honest about its information.
+
+Real-world aviation data can be incomplete, delayed, unavailable, or inconsistent.
+
+Handle these situations correctly.
+
+Implement:
+
+- Data freshness indicators.
+- Provider attribution.
+- Source timestamps.
+- Missing field handling.
+- Data validation.
+- Duplicate detection.
+- Stale record handling.
+- Invalid coordinate rejection.
+- Time-zone-aware date formatting.
+- Unit conversion.
+- Consistent status definitions.
+
+Use UTC internally for timestamps.
+
+Convert to local time only for presentation.
+
+Support:
+
+- Feet and meters.
+- Knots and kilometers per hour.
+- Nautical miles and kilometers.
+
+Allow users to configure preferred units.
+
+Make unit conversions mathematically correct.
+
+Clearly identify estimated or derived values.
+
+Never describe the platform as an official aviation authority or air traffic control system.
+
+Do not imply that the information can replace official flight operations or safety-critical aviation systems.
+
+# 18. PERFORMANCE ENGINEERING
+
+Performance is a first-class requirement.
+
+The application must remain lightweight despite handling potentially large volumes of geographical and aviation data.
+
+Do not build an unnecessarily heavy application.
+
+## Map performance
+
+Use:
+
+- WebGL-based rendering.
+- Efficient vector tiles.
+- Viewport-based aircraft retrieval.
+- Marker clustering where appropriate.
+- Efficient geographic filtering.
+- Batched rendering.
+- Reusable rendering resources.
+- Efficient map layer updates.
+
+Avoid:
+
+- Thousands of independent DOM markers.
+- Full map rerenders for small data changes.
+- Unnecessary animation loops.
+- Excessive layers.
+- Excessive visual effects.
+- Unnecessary geographical calculations on the main thread.
+
+Use Web Workers when heavy computations genuinely require them.
+
+## Data performance
+
+Implement:
+
+- Server-side filtering.
+- Caching.
+- Debounced searches.
+- Efficient API requests.
+- Request cancellation.
+- Pagination.
+- Incremental updates.
+- Connection management.
+- Appropriate retry policies.
+- Exponential backoff where suitable.
+
+Do not repeatedly retrieve identical data.
+
+Avoid unnecessary database queries.
+
+## Frontend performance
+
+Use:
+
+- Code splitting.
+- Lazy loading.
+- Efficient component boundaries.
+- Memoization where justified.
+- Proper state management.
+- Efficient selectors.
+- Optimized images.
+- Tree shaking.
+- Production builds.
+
+Do not use memoization everywhere without understanding its benefits.
+
+Avoid unnecessary dependencies.
+
+Do not introduce heavy libraries for simple features.
+
+## Device performance
+
+Support:
+
+- Modern desktop browsers.
+- Ordinary laptops.
+- Tablets.
+- Smartphones.
+
+Adapt map complexity and interface behavior to the device.
+
+Do not assume that every visitor has a high-end graphics card or unlimited internet.
+
+The map must remain usable on weaker devices.
+
+Target smooth interactions and stable rendering.
+
+Measure actual performance rather than claiming it is fast.
+
+# 19. USER INTERFACE AND EXPERIENCE
+
+Create a cohesive and exceptionally polished interface.
+
+Main desktop experience:
+
+- Large interactive map.
+- Compact navigation.
+- Search interface.
+- Selected aircraft information panel.
+- Contextual information.
+- Map controls.
+- Optional activity or statistics panel.
+
+The user should be able to collapse and expand supporting panels.
+
+Make the map occupy the majority of the screen.
+
+Do not bury the main experience beneath excessive dashboard cards.
+
+Use beautiful transitions.
+
+Provide clear loading states.
+
+Provide clear empty states.
+
+Provide understandable errors.
+
+Provide useful tooltips.
+
+Make the interface keyboard accessible.
+
+Implement responsive layouts.
+
+## Mobile experience
+
+Mobile must receive deliberate design attention.
+
+Do not simply shrink the desktop layout.
+
+Implement:
+
+- Full-screen or near-full-screen map.
+- Compact top search.
+- Bottom navigation where appropriate.
+- Bottom sheets for flight information.
+- Touch-friendly controls.
+- Responsive map controls.
+- Efficient aircraft selection.
+- Appropriate information density.
+
+Ensure that selected aircraft information does not completely obscure the map.
+
+# 20. SECURITY — ABSOLUTE PRIORITY
+
+Security must be considered from the beginning.
+
+Assume that users can inspect frontend code, browser requests, and network traffic.
+
+Anything delivered to the browser is potentially visible.
+
+Never put private secrets in frontend code.
+
+## Secrets and environment variables
+
+Keep all private API keys on the backend.
+
+Never expose:
+
+- Aviation provider secrets.
+- Database passwords.
+- Private service keys.
+- Authentication secrets.
+- Email provider credentials.
+- Redis credentials.
+- Private tokens.
+- Internal infrastructure credentials.
+
+Use environment variables.
+
+Provide a safe .env.example.
+
+Ensure .env files are ignored by Git.
+
+Only expose explicitly designated public configuration values.
+
+Never assume a variable is private merely because it is named with a particular prefix.
+
+## API security
+
+Implement:
+
+- Server-side validation.
+- Rate limiting.
+- Input sanitization.
+- Safe error handling.
+- Authentication checks.
+- Authorization checks.
+- CORS restrictions.
+- Secure HTTP headers.
+- Appropriate request size limits.
+- Protection against injection attacks.
+- Safe database queries.
+- Secure session management.
+
+Use parameterized database queries or a secure ORM.
+
+Prevent unauthorized access to saved user data.
+
+A user must never be able to retrieve another user's private information by changing an identifier.
+
+## Authentication security
+
+Implement secure authentication practices.
+
+Use established authentication providers where appropriate.
+
+Never build custom password storage unnecessarily.
+
+Do not store access tokens insecurely.
+
+Protect private endpoints.
+
+Use secure cookies and appropriate CSRF protection when using cookie-based authentication.
+
+Apply appropriate session expiration and revocation behavior.
+
+## Infrastructure security
+
+Implement:
+
+- HTTPS.
+- Security headers.
+- Dependency auditing.
+- Secret management.
+- Environment separation.
+- Production-safe logging.
+- Appropriate access permissions.
+
+Do not expose internal system details through public endpoints.
+
+Do not commit secrets or private configuration to GitHub.
+
+## Privacy
+
+Collect as little personal information as possible.
+
+Do not request unnecessary location permissions.
+
+If browser geolocation is implemented, ask for explicit permission and explain why it is needed.
+
+Provide a privacy policy appropriate to the actual features.
+
+Do not claim that data is deleted or protected by a mechanism that has not actually been implemented.
+
+# 21. MAP DATA AND TILE PROVIDER CONFIGURATION
+
+The mapping system must be configurable.
+
+Do not hardcode one tile provider throughout the application.
+
+Create configuration for:
+
+- Map style URL.
+- Tile provider.
+- Public map access token if required.
+- Attribution.
+- Default geographical position.
+- Default zoom.
+- Available map styles.
+
+Use a legitimate tile provider.
+
+Respect attribution requirements and provider usage policies.
+
+Do not rely on public demonstration tile servers for unlimited production traffic.
+
+Make it possible to change the map provider without rewriting the entire application.
+
+If a map API key is required, document it.
+
+If no API key is configured, use a suitable permitted fallback where available.
+
+Do not use copyrighted map assets without permission.
+
+# 22. APPLICATION CONFIGURATION
+
+Nothing important should be hardcoded unnecessarily.
+
+Centralize configuration.
+
+Use environment variables for:
+
+- API base URLs.
+- Aviation provider credentials.
+- Map tile configuration.
+- Database connection.
+- Authentication configuration.
+- Redis connection.
+- Realtime configuration.
+- Email service configuration.
+- Deployment-specific settings.
+
+Use validated configuration schemas.
+
+Fail clearly when a required production configuration is missing.
+
+Do not crash the public demonstration application simply because an optional service is unavailable.
+
+Separate:
+
+- Development configuration.
+- Test configuration.
+- Production configuration.
+
+Do not scatter configuration values across components.
+
+Avoid hardcoded user information, project data, flight records, airport records, or provider responses.
+
+Static reference datasets may be bundled where justified, but clearly distinguish them from live data.
+
+# 23. DEMONSTRATION MODE
+
+The application must be useful immediately after installation.
+
+Do not make me configure paid services just to see the application.
+
+Implement a complete demonstration mode.
+
+This should include:
+
+- Clearly labelled sample aircraft.
+- Sample airports.
+- Sample flights.
+- Sample flight routes.
+- Sample airline information.
+- Interactive map controls.
+- Search functionality.
+- Flight information panels.
+- Airport details.
+- Aircraft selection.
+- Flight trail visualization where appropriate.
+
+Use carefully designed demonstration datasets.
+
+Do not generate random aircraft positions that look like genuine live traffic without clearly labelling them.
+
+If simulated movement is implemented, visibly label it as simulated.
+
+The interface must clearly show:
+
+DEMO DATA — NOT LIVE AVIATION INFORMATION
+
+When real API credentials are configured, the application should switch to the actual provider through the provider abstraction.
+
+The user experience should remain consistent between modes.
+
+This is extremely important.
+
+# 24. LEGAL AND DATA PROVIDER COMPLIANCE
+
+Respect the terms of every external data provider.
+
+Implement provider attribution where required.
+
+Document:
+
+- Data source.
+- Data licensing.
+- Permitted usage.
+- Data retention requirements.
+- Rate limits.
+- Redistribution restrictions.
+
+Do not claim ownership of third-party aviation data.
+
+Do not present unofficial information as authoritative.
+
+Create an appropriate privacy policy, terms of use, and data-source disclosure.
+
+Only describe privacy and security guarantees that the implementation actually supports.
+
+# 25. SOFTWARE ARCHITECTURE AND PROJECT STRUCTURE
+
+Use a clean, professional, maintainable architecture.
+
+Do not put the entire application into one file.
+
+Do not create hundreds of unnecessary files.
+
+Use logical separation of responsibilities.
+
+Recommended monorepo structure:
+
+skytrace/
+│
+├── apps/
+│   ├── web/
+│   │   ├── src/
+│   │   │   ├── app/
+│   │   │   ├── components/
+│   │   │   ├── features/
+│   │   │   │   ├── map/
+│   │   │   │   ├── aircraft/
+│   │   │   │   ├── flights/
+│   │   │   │   ├── airports/
+│   │   │   │   ├── airlines/
+│   │   │   │   ├── search/
+│   │   │   │   ├── analytics/
+│   │   │   │   ├── authentication/
+│   │   │   │   └── settings/
+│   │   │   ├── hooks/
+│   │   │   ├── services/
+│   │   │   ├── stores/
+│   │   │   ├── styles/
+│   │   │   ├── types/
+│   │   │   └── utils/
+│   │   ├── public/
+│   │   └── package.json
+│   │
+│   └── api/
+│       ├── src/
+│       │   ├── config/
+│       │   ├── modules/
+│       │   ├── providers/
+│       │   ├── middleware/
+│       │   ├── database/
+│       │   ├── realtime/
+│       │   ├── services/
+│       │   ├── utils/
+│       │   └── server.ts
+│       └── package.json
+│
+├── packages/
+│   ├── shared/
+│   ├── aviation-types/
+│   └── validation/
+│
+├── database/
+│   ├── migrations/
+│   └── seeds/
+│
+├── tests/
+│
+├── docs/
+│
+├── .gitignore
+├── .env.example
+├── package.json
+├── README.md
+├── LICENSE
+└── deployment documentation
+
+You may improve this structure where necessary.
+
+Do not introduce unnecessary packages or abstraction layers.
+
+Use TypeScript consistently.
+
+Use strict TypeScript settings.
+
+Keep the architecture understandable to another developer.
+
+If a monorepo introduces unnecessary complexity for the selected deployment, use a simpler structure without compromising separation of concerns.
+
+# 26. TECHNOLOGY SELECTION
+
+Evaluate and choose compatible, stable technologies.
+
+Recommended frontend:
+
+- React.
+- TypeScript.
+- Vite.
+- MapLibre GL JS.
+- React integration for MapLibre.
+- TanStack Query.
+- Zustand where shared state requires it.
+- Tailwind CSS or carefully structured CSS.
+- Lucide React.
+- Recharts where analytics are needed.
+
+Recommended backend:
+
+- Node.js.
+- TypeScript.
+- Fastify or Express.
+- PostgreSQL.
+- PostGIS.
+- Redis where justified.
+- WebSockets or Server-Sent Events.
+
+Recommended testing:
+
+- Vitest.
+- React Testing Library.
+- Playwright.
+- ESLint.
+- Prettier.
+
+Use compatible stable versions.
+
+Verify package compatibility before installing dependencies.
+
+Do not install every suggested technology automatically.
+
+Choose only what the actual implementation needs.
+
+# 27. LOCAL DEVELOPMENT AND VS CODE
+
+This application must be easy to run locally on a Windows computer using Visual Studio Code.
+
+Do not assume that I am using Linux or Ubuntu.
+
+Provide complete instructions for:
+
+- Installing Node.js.
+- Opening the project in VS Code.
+- Installing dependencies.
+- Configuring environment variables.
+- Running the frontend.
+- Running the backend.
+- Running the database if needed.
+- Running demonstration mode.
+- Running tests.
+- Creating a production build.
+
+Provide convenient root-level scripts where appropriate.
+
+For example:
+
+npm install
+
+npm run dev
+
+npm run build
+
+npm run test
+
+npm run lint
+
+npm run typecheck
+
+The actual scripts must correspond to the project architecture.
+
+If a local database is required, provide an easy Docker Compose setup where practical, but do not make Docker mandatory for basic frontend demonstration mode.
+
+Make the application start without requiring unnecessary external services.
+
+The default local setup must be straightforward.
+
+Do not leave me guessing about which terminal directory to use or which command to execute.
+
+# 28. VERCEL AND NETLIFY DEPLOYMENT
+
+Prepare the application for direct deployment.
+
+Vercel and Netlify are important deployment targets.
+
+However, understand that frontend hosting and backend hosting are different things.
+
+Do not assume a permanent WebSocket server, PostgreSQL instance, or Redis server can run directly inside an ordinary static frontend deployment.
+
+Choose a compatible architecture.
+
+For example:
+
+- Frontend on Vercel or Netlify.
+- Backend on a suitable Node.js hosting service or compatible serverless infrastructure.
+- PostgreSQL on a managed database service.
+- Redis on an appropriate managed service.
+
+Where serverless deployment is appropriate, implement compatible serverless handlers.
+
+Where persistent WebSocket connections are required, use infrastructure that supports them.
+
+Document the architecture accurately.
+
+Provide:
+
+- Vercel configuration.
+- Netlify configuration.
+- Environment variable instructions.
+- Build commands.
+- Output directories.
+- Routing configuration.
+- Backend deployment instructions.
+- Database setup.
+- Production verification steps.
+
+Ensure the frontend can be deployed independently in demonstration mode.
+
+Do not expose backend secrets in frontend build variables.
+
+Do not rely on localhost URLs in production.
+
+Use validated environment-specific configuration.
+
+# 29. GITHUB READINESS
+
+Prepare the project for GitHub from the beginning.
+
+Include:
+
+- Proper .gitignore.
+- Detailed README.md.
+- LICENSE.
+- .env.example.
+- Clean package configuration.
+- Consistent naming.
+- Clear folder structure.
+- Useful documentation.
+- Installation instructions.
+- Architecture overview.
+- API documentation.
+- Deployment instructions.
+
+Never commit:
+
+- API keys.
+- Database passwords.
+- .env files.
+- Private credentials.
+- User data.
+- Local build artifacts.
+- Dependency directories.
+
+Ensure that a fresh Git clone can be configured and run using the README instructions.
+
+# 30. COMPREHENSIVE README
+
+Create a genuinely detailed professional README.
+
+It must include:
+
+1. Project overview.
+2. Main features.
+3. Screenshots section with clearly identified placeholders until actual screenshots exist.
+4. Technology stack.
+5. Architecture overview.
+6. Folder structure.
+7. Prerequisites.
+8. Installation.
+9. Environment variable setup.
+10. Demonstration mode.
+11. Live aviation API configuration.
+12. Supported data providers.
+13. Database setup.
+14. Authentication setup.
+15. Local development.
+16. Available scripts.
+17. Testing.
+18. Production build.
+19. Vercel deployment.
+20. Netlify deployment.
+21. Backend deployment.
+22. Database deployment.
+23. Security practices.
+24. API limitations.
+25. Data attribution.
+26. Troubleshooting.
+27. Contribution guidelines.
+28. License information.
+
+Explain things in clear language.
+
+Do not write an incomplete README that only says npm install and npm run dev.
+
+# 31. ERROR HANDLING AND TESTING
+
+Test the actual implementation.
+
+Do not assume the application works because code generation completed.
+
+Implement:
+
+- Unit tests.
+- Integration tests.
+- Component tests.
+- API tests.
+- Database tests where appropriate.
+- End-to-end tests.
+
+Test:
+
+- Initial application loading.
+- Map initialization.
+- Map controls.
+- Aircraft selection.
+- Aircraft positioning.
+- Flight search.
+- Airport search.
+- Flight details.
+- Route rendering.
+- Missing aviation data.
+- Stale aviation data.
+- API failures.
+- Authentication.
+- Authorization.
+- Saved items.
+- Settings.
+- Responsive layouts.
+- Error states.
+- Production builds.
+
+Run TypeScript checks.
+
+Run ESLint.
+
+Run tests.
+
+Run the production build.
+
+Fix discovered issues.
+
+Do not disable important checks to make the build pass.
+
+Do not use excessive any types.
+
+Do not hide errors.
+
+Do not report tests as successful unless they have actually run successfully.
+
+# 32. OBSERVABILITY AND MAINTAINABILITY
+
+Implement appropriate operational visibility.
+
+Use structured logging.
+
+Distinguish development logs from production logs.
+
+Monitor:
+
+- API errors.
+- Provider availability.
+- Data freshness.
+- Rate-limit responses.
+- Backend health.
+- Database connectivity.
+- Realtime connection failures.
+
+Never log API secrets, passwords, session tokens, or sensitive user information.
+
+Use health endpoints.
+
+Implement graceful handling of external provider outages.
+
+Make the application capable of informing users when live data is temporarily unavailable.
+
+Do not let one unavailable aviation provider crash the entire frontend.
+
+# 33. FUTURE EXPANSION
+
+Design the platform so that it can grow without needing a complete rewrite.
+
+Potential future capabilities include:
+
+- Advanced historical flight playback.
+- Detailed flight history.
+- Airport arrival and departure boards.
+- Aircraft fleet tracking.
+- Airline route networks.
+- Weather overlays.
+- Flight alerts.
+- Favorite aircraft notifications.
+- Airport traffic analytics.
+- Geographic heatmaps.
+- Advanced filters.
+- Multi-provider data aggregation.
+- Premium accounts.
+- Subscription management.
+- Advanced user dashboards.
+- Personalized tracking.
+- Exportable flight information.
+- Mobile application integration.
+
+Do not implement fake future features.
+
+Build appropriate extension points and avoid unnecessary infrastructure until a feature requires it.
+
+# 34. DEVELOPMENT AND IMPLEMENTATION REQUIREMENTS
+
+I want the actual finished application, not a proposal, wireframe, or collection of disconnected code snippets.
+
+You must create and implement the project as completely as your environment allows.
+
+Do not stop after describing the architecture.
+
+Do not only generate the frontend design.
+
+Do not create a static visual mockup and call it a tracking platform.
+
+Implement real interactions and connect the components properly.
+
+Where external services cannot be configured, implement working development-mode alternatives and production-ready integration points.
+
+Use your own engineering judgment to make the best decisions.
+
+If a critical decision requires my involvement, especially an API provider, paid service, API key, domain, or external account, explain the requirement clearly and ask me.
+
+Do not invent API credentials.
+
+Do not assume that I have paid subscriptions.
+
+Do not use paid services without my approval.
+
+Continue implementing all independent functionality while waiting for external credentials.
+
+## Code quality requirements
+
+Write clean, pure, professional code.
+
+By pure code, I mean code that is:
+
+- Well structured.
+- Readable.
+- Maintainable.
+- Predictable.
+- Efficient.
+- Strongly typed.
+- Consistent.
+- Properly separated.
+- Easy to debug.
+- Easy to extend.
+
+Use functional programming principles where appropriate.
+
+Use reusable components.
+
+Use clear interfaces.
+
+Use appropriate abstractions.
+
+Avoid unnecessary complexity.
+
+Avoid duplicated code.
+
+Avoid enormous components.
+
+Avoid meaningless comments.
+
+Avoid unnecessary dependencies.
+
+Avoid hardcoded values.
+
+Avoid fake implementations.
+
+Avoid unsafe shortcuts.
+
+Avoid deprecated APIs.
+
+Avoid unfinished TODOs in critical functionality.
+
+Do not introduce random values into real-data features.
+
+# 35. FINAL ACCEPTANCE CRITERIA
+
+The application should only be considered complete when the following have been implemented or explicitly identified as requiring external configuration.
+
+APPLICATION:
+- Professional original branding.
+- Fully functional responsive interface.
+- Interactive global map.
+- Aircraft visualization.
+- Aircraft selection.
+- Flight information.
+- Flight search.
+- Airport discovery.
+- Airport information.
+- Route visualization.
+- Airline discovery.
+- Aircraft information.
+- Advanced filters.
+- Useful analytics.
+- Settings.
+- Error states.
+- Demonstration mode.
+
+DATA:
+- Aviation provider abstraction.
+- Data normalization.
+- Live provider integration where credentials are available.
+- Data freshness indicators.
+- Honest simulated/live data separation.
+- Caching.
+- Rate-limit handling.
+- Missing-data handling.
+
+INFRASTRUCTURE:
+- Clean backend architecture.
+- Database-ready architecture.
+- Authentication-ready architecture.
+- Persistent storage where configured.
+- Secure APIs.
+- Realtime update infrastructure where supported.
+
+QUALITY:
+- Responsive desktop and mobile layouts.
+- Accessible interface.
+- Lightweight implementation.
+- Optimized geographical rendering.
+- No avoidable memory leaks.
+- No known critical bugs.
+- Successful production build.
+- Passing available automated tests.
+
+DELIVERY:
+- Complete source code.
+- Clean GitHub repository structure.
+- Detailed README.
+- .gitignore.
+- .env.example.
+- License.
+- Local VS Code instructions.
+- Vercel deployment instructions.
+- Netlify deployment instructions.
+- Backend deployment documentation.
+- Database configuration documentation.
+- Security documentation.
+
+Do not claim that external API integration, persistent authentication, or real-time infrastructure is fully operational until it has actually been configured and tested.
+
+# 36. FINAL INSTRUCTION: BUILD THE BEST POSSIBLE VERSION
+
+I want you to take this project extremely seriously.
+
+Take as much time as you can reasonably use to think, plan, implement, inspect, test, optimize, and improve the actual application.
+
+Do not rush.
+
+Do not sacrifice quality to finish quickly.
+
+Do not unnecessarily simplify the product into a basic map with a few aircraft icons.
+
+Do not add features simply to make the feature list longer.
+
+Every feature must work correctly and contribute meaningful value.
+
+Make intelligent architectural decisions.
+
+Make the interface extraordinarily polished.
+
+Make the map genuinely useful.
+
+Make the code clean.
+
+Make the application lightweight.
+
+Make security a priority from the beginning.
+
+Make the project easy to run locally.
+
+Make it ready for GitHub.
+
+Make it straightforward to deploy.
+
+Make sure the project can operate in demonstration mode without paid services and transition to real aviation data when the necessary providers are configured.
+
+Most importantly, never misrepresent simulated data as real aviation information.
+
+I want an application that demonstrates genuine engineering ability and could serve as a serious professional portfolio project.
+
+Think beyond an ordinary website.
+
+Think of a complete aviation intelligence product.
+
+Build the actual application, inspect your implementation, run the available checks, fix the issues, and improve it until it meets the highest practical quality standards.
+
+Start implementing the complete project now.
+
+Do not stop at a plan.
+
+Do not wait for approval between implementation stages.
+
+Make the best reasonable decisions independently, and only ask me when an external API, credential, paid service, account, or other decision genuinely requires my involvement.
+
+Deliver the complete working application and all supporting files.
+
+The finished product should exceed ordinary portfolio standards in engineering quality, usability, visual design, security, performance, and completeness.

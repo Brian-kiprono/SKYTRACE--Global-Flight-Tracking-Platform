@@ -1,0 +1,27 @@
+version: "3.9"
+
+services:
+  postgres:
+    image: postgis/postgis:16-3.4-alpine
+    container_name: skytrace-postgres
+    environment:
+      POSTGRES_USER: skytrace
+      POSTGRES_PASSWORD: skytrace_local_dev_password
+      POSTGRES_DB: skytrace
+    ports:
+      - "5432:5432"
+    volumes:
+      - skytrace_pg_data:/var/lib/postgresql/data
+      - ./database/migrations/001_initial_postgis_schema.sql:/docker-entrypoint-initdb.d/001_schema.sql:ro
+
+  redis:
+    image: redis:7-alpine
+    container_name: skytrace-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - skytrace_redis_data:/data
+
+volumes:
+  skytrace_pg_data:
+  skytrace_redis_data:

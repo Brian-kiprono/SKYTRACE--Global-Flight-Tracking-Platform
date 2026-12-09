@@ -1,0 +1,6 @@
+{
+  "name": "SKYTRACE",
+  "description": "Global aviation intelligence, real-time aircraft tracking, airport discovery, and flight route visualization platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
